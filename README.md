@@ -20,7 +20,7 @@
 
 **400 вопросов · 8 тем · 20 вопросов в партии** &nbsp; / &nbsp; Kotlin, Ktor, WebSockets
 
-[Скачать APK](https://github.com/azamat-n/quiz-friends-tv/releases/tag/v1.0) · [Как устроена игра](https://github.com/azamat-n/quiz-friends-tv#три-продуктовых-решения) · [Исходный код](https://github.com/azamat-n/quiz-friends-tv/tree/main/app/src/main/java/com/example/tvquiz)
+[Играть на сайте](https://azamat-n.github.io/quiz-friends-tv/) · [Скачать APK](https://github.com/azamat-n/quiz-friends-tv/releases/tag/v1.0) · [Как устроена игра](https://github.com/azamat-n/quiz-friends-tv#три-продуктовых-решения) · [Исходный код](https://github.com/azamat-n/quiz-friends-tv/tree/main/app/src/main/java/com/example/tvquiz)
 
 ---
 
