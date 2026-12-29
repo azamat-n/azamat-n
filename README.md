@@ -12,6 +12,15 @@
 **8 занятий · 33 буквы · 109 карточек** &nbsp; / &nbsp; Kotlin, Jetpack Compose, Room
 
 [Играть на сайте](https://azamat-n.github.io/bukvograd/) · [Скачать APK](https://github.com/azamat-n/bukvograd/releases/tag/v1.1.0-demo) · [Разбор продуктовых решений](https://github.com/azamat-n/bukvograd/blob/main/docs/product.md) · [Пример занятия](https://github.com/azamat-n/bukvograd/blob/main/docs/lesson.md) · [Исходный код](https://github.com/azamat-n/bukvograd/tree/main/app/src/main/java/ru/bukvograd)
+## [Квиз для друзей · Android TV](https://github.com/azamat-n/quiz-friends-tv)
+
+Как собрать за одним телевизором до 12 игроков без установки приложения на каждый телефон? Телевизор запускает локальный сервер, а гости сканируют QR-код и отвечают в браузере. Варианты на ТВ и кнопки на телефоне совпадают по цвету, форме и букве.
+
+[![Квиз для друзей — вопрос на экране телевизора](https://raw.githubusercontent.com/azamat-n/quiz-friends-tv/main/docs/question.png)](https://github.com/azamat-n/quiz-friends-tv)
+
+**400 вопросов · 8 тем · 20 вопросов в партии** &nbsp; / &nbsp; Kotlin, Ktor, WebSockets
+
+[Скачать APK](https://github.com/azamat-n/quiz-friends-tv/releases/tag/v1.0) · [Как устроена игра](https://github.com/azamat-n/quiz-friends-tv#три-продуктовых-решения) · [Исходный код](https://github.com/azamat-n/quiz-friends-tv/tree/main/app/src/main/java/com/example/tvquiz)
 
 ---
 
