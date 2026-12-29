@@ -11,7 +11,7 @@
 
 **8 занятий · 33 буквы · 109 карточек** &nbsp; / &nbsp; Kotlin, Jetpack Compose, Room
 
-[Разбор продуктовых решений](https://github.com/azamat-n/bukvograd/blob/main/docs/product.md) · [Пример занятия](https://github.com/azamat-n/bukvograd/blob/main/docs/lesson.md) · [Исходный код](https://github.com/azamat-n/bukvograd/tree/main/app/src/main/java/ru/bukvograd)
+[Скачать APK](https://github.com/azamat-n/bukvograd/releases/tag/v1.1.0-demo) · [Разбор продуктовых решений](https://github.com/azamat-n/bukvograd/blob/main/docs/product.md) · [Пример занятия](https://github.com/azamat-n/bukvograd/blob/main/docs/lesson.md) · [Исходный код](https://github.com/azamat-n/bukvograd/tree/main/app/src/main/java/ru/bukvograd)
 
 ---
 
