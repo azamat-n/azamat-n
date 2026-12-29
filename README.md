@@ -1,6 +1,8 @@
 # Азамат Нугманов
 **Product Lead · B2B software · Business process automation**
 
+[Личное портфолио](https://azamat-n.github.io/) · [Связаться со мной](https://azamat-n.github.io/#contact)
+
 Руковожу продуктами для автоматизации бизнеса. Работаю с электронным документооборотом и интеграциями корпоративных систем. В портфолио разбираю решения на конкретных примерах — от первого экрана до тестов, которые проверяют поведение приложения.
 
 ## [Буквоград · Android TV](https://github.com/azamat-n/bukvograd)
@@ -12,6 +14,7 @@
 **8 занятий · 33 буквы · 109 карточек** &nbsp; / &nbsp; Kotlin, Jetpack Compose, Room
 
 [Играть на сайте](https://azamat-n.github.io/bukvograd/) · [Скачать APK](https://github.com/azamat-n/bukvograd/releases/tag/v1.1.0-demo) · [Разбор продуктовых решений](https://github.com/azamat-n/bukvograd/blob/main/docs/product.md) · [Пример занятия](https://github.com/azamat-n/bukvograd/blob/main/docs/lesson.md) · [Исходный код](https://github.com/azamat-n/bukvograd/tree/main/app/src/main/java/ru/bukvograd)
+
 ## [Квиз для друзей · Android TV](https://github.com/azamat-n/quiz-friends-tv)
 
 Как собрать за одним телевизором до 12 игроков без установки приложения на каждый телефон? Телевизор запускает локальный сервер, а гости сканируют QR-код и отвечают в браузере. Варианты на ТВ и кнопки на телефоне совпадают по цвету, форме и букве.
