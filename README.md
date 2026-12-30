@@ -24,7 +24,3 @@
 **450 вопросов · 9 тем · 20 вопросов в партии** &nbsp; / &nbsp; Kotlin, Ktor, WebSockets
 
 [Играть на сайте](https://azamat-n.github.io/quiz-friends-tv/) · [Скачать APK](https://github.com/azamat-n/quiz-friends-tv/releases/tag/v1.4.1) · [itch.io](https://azamat-n.itch.io/quiz-friends-tv) · [Как устроена игра](https://github.com/azamat-n/quiz-friends-tv#три-продуктовых-решения) · [Исходный код](https://github.com/azamat-n/quiz-friends-tv/tree/main/app/src/main/java/com/example/tvquiz)
-
----
-
-Открыт к предложениям **Product Lead** и **Technical Product Manager** в B2B, автоматизации и платформенных продуктах.
