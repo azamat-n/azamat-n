@@ -17,10 +17,10 @@
 
 ## [Квиз для друзей · Android TV](https://github.com/azamat-n/quiz-friends-tv)
 
-Как собрать за одним телевизором до 12 игроков без установки приложения на каждый телефон? Телевизор запускает локальный сервер, а гости сканируют QR-код и отвечают в браузере. В версии 1.4.1 ведущий зачитывает все 450 вопросов и ответы, в том числе 50 задач по ИТ с пояснениями. Текст виден и на телефоне, а после ответов всех игроков квиз продолжается автоматически.
+Как собрать за одним телевизором до 12 игроков без установки приложения на каждый телефон? Телевизор запускает локальный сервер, а гости сканируют QR-код и отвечают в браузере. В версии 1.5 есть 95 задач по ИТ с пояснениями. Озвучены 450 из 495 вопросов и ответов. Сборка Lite содержит тот же банк без озвучки. Текст виден и на телефоне, а после ответов всех игроков квиз продолжается автоматически.
 
 [![Квиз для друзей — вопрос на экране телевизора](https://raw.githubusercontent.com/azamat-n/quiz-friends-tv/main/docs/it.png)](https://github.com/azamat-n/quiz-friends-tv)
 
-**450 вопросов · 9 тем · 20 вопросов в партии** &nbsp; / &nbsp; Kotlin, Ktor, WebSockets
+**495 вопросов · 9 тем · 20 вопросов в партии** &nbsp; / &nbsp; Kotlin, Ktor, WebSockets
 
-[Играть на сайте](https://azamat-n.github.io/quiz-friends-tv/) · [Скачать APK](https://github.com/azamat-n/quiz-friends-tv/releases/tag/v1.4.1) · [itch.io](https://azamat-n.itch.io/quiz-friends-tv) · [Как устроена игра](https://github.com/azamat-n/quiz-friends-tv#три-продуктовых-решения) · [Исходный код](https://github.com/azamat-n/quiz-friends-tv/tree/main/app/src/main/java/com/example/tvquiz)
+[Играть на сайте](https://azamat-n.github.io/quiz-friends-tv/) · [Скачать APK](https://github.com/azamat-n/quiz-friends-tv/releases/tag/v1.5) · [itch.io](https://azamat-n.itch.io/quiz-friends-tv) · [Как устроена игра](https://github.com/azamat-n/quiz-friends-tv#три-продуктовых-решения) · [Исходный код](https://github.com/azamat-n/quiz-friends-tv/tree/main/app/src/main/java/com/example/tvquiz)
